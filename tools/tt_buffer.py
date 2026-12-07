@@ -17,14 +17,17 @@ def gql(query, variables=None):
     return d["data"]
 
 def buffer_posts():
-    out, after = [], None
-    while True:
-        d = gql("""query($input: PostsInput!, $after: String) { posts(input: $input, first: 50, after: $after) {
-                     edges { node { id status dueAt text } } pageInfo { hasNextPage endCursor } } }""",
-                {"input": {"organizationId": ORG, "filter": {"channelIds": [CHANNEL], "status": ["scheduled", "sending", "sent", "needs_approval"]}}, "after": after})["posts"]
-        out += [e["node"] for e in d["edges"]]
-        if not d["pageInfo"]["hasNextPage"]: return out
-        after = d["pageInfo"]["endCursor"]
+    out = []
+    for status in ("scheduled", "sending", "sent", "needs_approval"):  # the API returns nothing when several statuses are combined
+        after = None
+        while True:
+            d = gql("""query($input: PostsInput!, $after: String) { posts(input: $input, first: 50, after: $after) {
+                         edges { node { id status dueAt text } } pageInfo { hasNextPage endCursor } } }""",
+                    {"input": {"organizationId": ORG, "filter": {"channelIds": [CHANNEL], "status": [status]}}, "after": after})["posts"]
+            out += [e["node"] for e in d["edges"]]
+            if not d["pageInfo"]["hasNextPage"]: break
+            after = d["pageInfo"]["endCursor"]
+    return out
 
 q = json.load(open(os.path.join(REPO_DIR, "reels", "queue.json")))["queue"]
 now = datetime.datetime.now(datetime.timezone.utc)
