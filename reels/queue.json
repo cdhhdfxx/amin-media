@@ -49,6 +49,456 @@
    "name": "r010-strategy-hopping",
    "slot_utc": "2026-12-11T16:00Z",
    "baghdad": "2026-12-11 19:00"
+  },
+  {
+   "name": "r011-1-2-percent",
+   "slot_utc": "2026-12-12T10:00Z",
+   "baghdad": "2026-12-12 13:00"
+  },
+  {
+   "name": "r012-risk-reward",
+   "slot_utc": "2026-12-12T16:00Z",
+   "baghdad": "2026-12-12 19:00"
+  },
+  {
+   "name": "r013-loss-math",
+   "slot_utc": "2026-12-13T10:00Z",
+   "baghdad": "2026-12-13 13:00"
+  },
+  {
+   "name": "r014-lot-size",
+   "slot_utc": "2026-12-13T16:00Z",
+   "baghdad": "2026-12-13 19:00"
+  },
+  {
+   "name": "r015-where-sl",
+   "slot_utc": "2026-12-14T10:00Z",
+   "baghdad": "2026-12-14 13:00"
+  },
+  {
+   "name": "r016-daily-limit",
+   "slot_utc": "2026-12-14T16:00Z",
+   "baghdad": "2026-12-14 19:00"
+  },
+  {
+   "name": "r017-winrate",
+   "slot_utc": "2026-12-15T10:00Z",
+   "baghdad": "2026-12-15 13:00"
+  },
+  {
+   "name": "r018-margin-call",
+   "slot_utc": "2026-12-15T16:00Z",
+   "baghdad": "2026-12-15 19:00"
+  },
+  {
+   "name": "r019-eggs-basket",
+   "slot_utc": "2026-12-16T10:00Z",
+   "baghdad": "2026-12-16 13:00"
+  },
+  {
+   "name": "r020-journal",
+   "slot_utc": "2026-12-16T16:00Z",
+   "baghdad": "2026-12-16 19:00"
+  },
+  {
+   "name": "r021-revenge-trade",
+   "slot_utc": "2026-12-17T10:00Z",
+   "baghdad": "2026-12-17 13:00"
+  },
+  {
+   "name": "r022-fomo",
+   "slot_utc": "2026-12-17T16:00Z",
+   "baghdad": "2026-12-17 19:00"
+  },
+  {
+   "name": "r023-greed",
+   "slot_utc": "2026-12-18T10:00Z",
+   "baghdad": "2026-12-18 13:00"
+  },
+  {
+   "name": "r024-after-loss",
+   "slot_utc": "2026-12-18T16:00Z",
+   "baghdad": "2026-12-18 19:00"
+  },
+  {
+   "name": "r025-overconfidence",
+   "slot_utc": "2026-12-19T10:00Z",
+   "baghdad": "2026-12-19 13:00"
+  },
+  {
+   "name": "r026-best-trade",
+   "slot_utc": "2026-12-19T16:00Z",
+   "baghdad": "2026-12-19 19:00"
+  },
+  {
+   "name": "r027-sleep-family",
+   "slot_utc": "2026-12-20T10:00Z",
+   "baghdad": "2026-12-20 13:00"
+  },
+  {
+   "name": "r028-social-media",
+   "slot_utc": "2026-12-20T16:00Z",
+   "baghdad": "2026-12-20 19:00"
+  },
+  {
+   "name": "r029-discipline",
+   "slot_utc": "2026-12-21T10:00Z",
+   "baghdad": "2026-12-21 13:00"
+  },
+  {
+   "name": "r030-courage-fear",
+   "slot_utc": "2026-12-21T16:00Z",
+   "baghdad": "2026-12-21 19:00"
+  },
+  {
+   "name": "r031-what-forex",
+   "slot_utc": "2026-12-22T10:00Z",
+   "baghdad": "2026-12-22 13:00"
+  },
+  {
+   "name": "r032-candles",
+   "slot_utc": "2026-12-22T16:00Z",
+   "baghdad": "2026-12-22 19:00"
+  },
+  {
+   "name": "r033-buy-sell",
+   "slot_utc": "2026-12-23T10:00Z",
+   "baghdad": "2026-12-23 13:00"
+  },
+  {
+   "name": "r034-pip",
+   "slot_utc": "2026-12-23T16:00Z",
+   "baghdad": "2026-12-23 19:00"
+  },
+  {
+   "name": "r035-spread",
+   "slot_utc": "2026-12-24T10:00Z",
+   "baghdad": "2026-12-24 13:00"
+  },
+  {
+   "name": "r036-demo",
+   "slot_utc": "2026-12-24T16:00Z",
+   "baghdad": "2026-12-24 19:00"
+  },
+  {
+   "name": "r037-sessions",
+   "slot_utc": "2026-12-25T10:00Z",
+   "baghdad": "2026-12-25 13:00"
+  },
+  {
+   "name": "r038-trade-vs-invest",
+   "slot_utc": "2026-12-25T16:00Z",
+   "baghdad": "2026-12-25 19:00"
+  },
+  {
+   "name": "r039-trend",
+   "slot_utc": "2026-12-26T10:00Z",
+   "baghdad": "2026-12-26 13:00"
+  },
+  {
+   "name": "r040-order-types",
+   "slot_utc": "2026-12-26T16:00Z",
+   "baghdad": "2026-12-26 19:00"
+  },
+  {
+   "name": "r041-gold-dollar",
+   "slot_utc": "2026-12-27T10:00Z",
+   "baghdad": "2026-12-27 13:00"
+  },
+  {
+   "name": "r042-iraqis-gold",
+   "slot_utc": "2026-12-27T16:00Z",
+   "baghdad": "2026-12-27 19:00"
+  },
+  {
+   "name": "r043-us-news-gold",
+   "slot_utc": "2026-12-28T10:00Z",
+   "baghdad": "2026-12-28 13:00"
+  },
+  {
+   "name": "r044-safe-haven",
+   "slot_utc": "2026-12-28T16:00Z",
+   "baghdad": "2026-12-28 19:00"
+  },
+  {
+   "name": "r045-gold-hours",
+   "slot_utc": "2026-12-29T10:00Z",
+   "baghdad": "2026-12-29 13:00"
+  },
+  {
+   "name": "r046-gold-mistakes",
+   "slot_utc": "2026-12-29T16:00Z",
+   "baghdad": "2026-12-29 19:00"
+  },
+  {
+   "name": "r047-gold-crisis",
+   "slot_utc": "2026-12-30T10:00Z",
+   "baghdad": "2026-12-30 13:00"
+  },
+  {
+   "name": "r048-physical-vs-trading",
+   "slot_utc": "2026-12-30T16:00Z",
+   "baghdad": "2026-12-30 19:00"
+  },
+  {
+   "name": "r049-gold-lot",
+   "slot_utc": "2026-12-31T10:00Z",
+   "baghdad": "2026-12-31 13:00"
+  },
+  {
+   "name": "r050-gold-flying",
+   "slot_utc": "2026-12-31T16:00Z",
+   "baghdad": "2026-12-31 19:00"
+  },
+  {
+   "name": "r051-dad",
+   "slot_utc": "2027-01-01T10:00Z",
+   "baghdad": "2027-01-01 13:00"
+  },
+  {
+   "name": "r052-signal-friend",
+   "slot_utc": "2027-01-01T16:00Z",
+   "baghdad": "2027-01-01 19:00"
+  },
+  {
+   "name": "r053-beginner-pro",
+   "slot_utc": "2027-01-02T10:00Z",
+   "baghdad": "2027-01-02 13:00"
+  },
+  {
+   "name": "r054-greed-fear",
+   "slot_utc": "2027-01-02T16:00Z",
+   "baghdad": "2027-01-02 19:00"
+  },
+  {
+   "name": "r055-stoploss-talks",
+   "slot_utc": "2027-01-03T10:00Z",
+   "baghdad": "2027-01-03 13:00"
+  },
+  {
+   "name": "r056-chart-talks",
+   "slot_utc": "2027-01-03T16:00Z",
+   "baghdad": "2027-01-03 19:00"
+  },
+  {
+   "name": "r057-you-last-year",
+   "slot_utc": "2027-01-04T10:00Z",
+   "baghdad": "2027-01-04 13:00"
+  },
+  {
+   "name": "r058-wife",
+   "slot_utc": "2027-01-04T16:00Z",
+   "baghdad": "2027-01-04 19:00"
+  },
+  {
+   "name": "r059-bot",
+   "slot_utc": "2027-01-05T10:00Z",
+   "baghdad": "2027-01-05 13:00"
+  },
+  {
+   "name": "r060-mom-gold",
+   "slot_utc": "2027-01-05T16:00Z",
+   "baghdad": "2027-01-05 19:00"
+  },
+  {
+   "name": "r061-get-rich-fast",
+   "slot_utc": "2027-01-06T10:00Z",
+   "baghdad": "2027-01-06 13:00"
+  },
+  {
+   "name": "r062-big-capital",
+   "slot_utc": "2027-01-06T16:00Z",
+   "baghdad": "2027-01-06 19:00"
+  },
+  {
+   "name": "r063-bots-sleep",
+   "slot_utc": "2027-01-07T10:00Z",
+   "baghdad": "2027-01-07 13:00"
+  },
+  {
+   "name": "r064-magic-indicator",
+   "slot_utc": "2027-01-07T16:00Z",
+   "baghdad": "2027-01-07 19:00"
+  },
+  {
+   "name": "r065-analyst-never-loses",
+   "slot_utc": "2027-01-08T10:00Z",
+   "baghdad": "2027-01-08 13:00"
+  },
+  {
+   "name": "r066-screen-24h",
+   "slot_utc": "2027-01-08T16:00Z",
+   "baghdad": "2027-01-08 19:00"
+  },
+  {
+   "name": "r067-paid-better",
+   "slot_utc": "2027-01-09T10:00Z",
+   "baghdad": "2027-01-09 13:00"
+  },
+  {
+   "name": "r068-buy-the-dip",
+   "slot_utc": "2027-01-09T16:00Z",
+   "baghdad": "2027-01-09 19:00"
+  },
+  {
+   "name": "r069-news-guarantee",
+   "slot_utc": "2027-01-10T10:00Z",
+   "baghdad": "2027-01-10 13:00"
+  },
+  {
+   "name": "r070-95-percent-ads",
+   "slot_utc": "2027-01-10T16:00Z",
+   "baghdad": "2027-01-10 19:00"
+  },
+  {
+   "name": "r071-one-percent",
+   "slot_utc": "2027-01-11T10:00Z",
+   "baghdad": "2027-01-11 13:00"
+  },
+  {
+   "name": "r072-nobody-starts-pro",
+   "slot_utc": "2027-01-11T16:00Z",
+   "baghdad": "2027-01-11 19:00"
+  },
+  {
+   "name": "r073-lost-first-account",
+   "slot_utc": "2027-01-12T10:00Z",
+   "baghdad": "2027-01-12 13:00"
+  },
+  {
+   "name": "r074-marathon",
+   "slot_utc": "2027-01-12T16:00Z",
+   "baghdad": "2027-01-12 19:00"
+  },
+  {
+   "name": "r075-invest-yourself",
+   "slot_utc": "2027-01-13T10:00Z",
+   "baghdad": "2027-01-13 13:00"
+  },
+  {
+   "name": "r076-life-lessons",
+   "slot_utc": "2027-01-13T16:00Z",
+   "baghdad": "2027-01-13 19:00"
+  },
+  {
+   "name": "r077-failure-path",
+   "slot_utc": "2027-01-14T10:00Z",
+   "baghdad": "2027-01-14 13:00"
+  },
+  {
+   "name": "r078-patience-pays",
+   "slot_utc": "2027-01-14T16:00Z",
+   "baghdad": "2027-01-14 19:00"
+  },
+  {
+   "name": "r079-letter-to-myself",
+   "slot_utc": "2027-01-15T10:00Z",
+   "baghdad": "2027-01-15 13:00"
+  },
+  {
+   "name": "r080-if-you-lost-today",
+   "slot_utc": "2027-01-15T16:00Z",
+   "baghdad": "2027-01-15 19:00"
+  },
+  {
+   "name": "r081-support-resistance",
+   "slot_utc": "2027-01-16T10:00Z",
+   "baghdad": "2027-01-16 13:00"
+  },
+  {
+   "name": "r082-trendline",
+   "slot_utc": "2027-01-16T16:00Z",
+   "baghdad": "2027-01-16 19:00"
+  },
+  {
+   "name": "r083-supply-demand",
+   "slot_utc": "2027-01-17T10:00Z",
+   "baghdad": "2027-01-17 13:00"
+  },
+  {
+   "name": "r084-engulfing",
+   "slot_utc": "2027-01-17T16:00Z",
+   "baghdad": "2027-01-17 19:00"
+  },
+  {
+   "name": "r085-false-breakout",
+   "slot_utc": "2027-01-18T10:00Z",
+   "baghdad": "2027-01-18 13:00"
+  },
+  {
+   "name": "r086-timeframes",
+   "slot_utc": "2027-01-18T16:00Z",
+   "baghdad": "2027-01-18 19:00"
+  },
+  {
+   "name": "r087-moving-averages",
+   "slot_utc": "2027-01-19T10:00Z",
+   "baghdad": "2027-01-19 13:00"
+  },
+  {
+   "name": "r088-rsi",
+   "slot_utc": "2027-01-19T16:00Z",
+   "baghdad": "2027-01-19 19:00"
+  },
+  {
+   "name": "r089-analysis-not-enough",
+   "slot_utc": "2027-01-20T10:00Z",
+   "baghdad": "2027-01-20 13:00"
+  },
+  {
+   "name": "r090-four-questions",
+   "slot_utc": "2027-01-20T16:00Z",
+   "baghdad": "2027-01-20 19:00"
+  },
+  {
+   "name": "r091-us-rates",
+   "slot_utc": "2027-01-21T10:00Z",
+   "baghdad": "2027-01-21 13:00"
+  },
+  {
+   "name": "r092-inflation-samoon",
+   "slot_utc": "2027-01-21T16:00Z",
+   "baghdad": "2027-01-21 19:00"
+  },
+  {
+   "name": "r093-strong-dollar",
+   "slot_utc": "2027-01-22T10:00Z",
+   "baghdad": "2027-01-22 13:00"
+  },
+  {
+   "name": "r094-recession",
+   "slot_utc": "2027-01-22T16:00Z",
+   "baghdad": "2027-01-22 19:00"
+  },
+  {
+   "name": "r095-nfp",
+   "slot_utc": "2027-01-23T10:00Z",
+   "baghdad": "2027-01-23 13:00"
+  },
+  {
+   "name": "r096-central-banks",
+   "slot_utc": "2027-01-23T16:00Z",
+   "baghdad": "2027-01-23 19:00"
+  },
+  {
+   "name": "r097-stocks-fx-crypto",
+   "slot_utc": "2027-01-24T10:00Z",
+   "baghdad": "2027-01-24 13:00"
+  },
+  {
+   "name": "r098-economic-calendar",
+   "slot_utc": "2027-01-24T16:00Z",
+   "baghdad": "2027-01-24 19:00"
+  },
+  {
+   "name": "r099-good-news-falls",
+   "slot_utc": "2027-01-25T10:00Z",
+   "baghdad": "2027-01-25 13:00"
+  },
+  {
+   "name": "r100-liquidity",
+   "slot_utc": "2027-01-25T16:00Z",
+   "baghdad": "2027-01-25 19:00"
   }
  ]
 }
